@@ -355,26 +355,16 @@ ul{list-style:none}
     color: #1e2b45;
     font-size: 1.15rem;
 }
-}
+
 .compare{background:#ffff;border-radius:var(--radius-lg);border:1px solid var(--gray-100);overflow:hidden;box-shadow:var(--shadow-sm)}
 .compare__table{width:100%;border-collapse:collapse}
 .compare__table th,.compare__table td{padding:18px 24px;text-align:left;font-size:.95rem;border-bottom:1px solid var(--gray-100)}
 .compare__table th{background:var(--gray-50);color:var(--navy-900);font-weight:600;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
 .compare__table tr:last-child td{border-bottom:0}
-.compare__table td{color:var(--navy-500)}
-.compare__table td:first-child{color:var(--navy-500);font-weight:500}
-.compare__hl{background:var(--gray-50000);color: white!important;font-weight:600!important;position:relative}
+.compare__table td{color:var(--muted)}
+.compare__table td:first-child{color:var(--navy-900);font-weight:500}
+.compare__hl{background:linear-gradient(180deg,rgba(148,185,236,.14),transparent);color:var(--navy-700)!important;font-weight:600!important;position:relative}
 th.compare__hl{color:#ffff!important;color:var(--white)!important}
-
-/* 11. Depoimentos */
-.testimonial{padding:32px;background:var(--white);border:1px solid var(--gray-100);border-radius:var(--radius);box-shadow:var(--shadow-sm);transition:var(--transition);display:flex;flex-direction:column}
-.testimonial:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
-.stars{color:#F59E0B;letter-spacing:2px;margin-bottom:14px;font-size:.95rem}
-.testimonial p{color:var(--gray-700);font-size:.98rem;flex:1}
-.person{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:22px;border-top:1px solid var(--gray-100)}
-.person img{width:48px;height:48px;border-radius:50%;object-fit:cover}
-.person strong{display:block;color:var(--navy-900);font-size:.92rem}
-.person span{color:var(--gray-500);font-size:.78rem}
 
 /* 12. CTA */
 .cta{padding:100px 0;background:var(--blue-300);color:var(--white);position:relative;overflow:hidden}
